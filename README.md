@@ -4,9 +4,9 @@ A full-featured restaurant management system with a beautiful, modern UI/UX. Foo
 
 > **Note:** This is a showcase repository. The source code is proprietary and owned by [Diraya](https://diraya.dev).
 
-[![React](https://img.shields.io/badge/React-18.x-61dafb?logo=react)](https://reactjs.org/)
+[![React](https://img.shields.io/badge/React-19.x-61dafb?logo=react)](https://reactjs.org/)
 [![Firebase](https://img.shields.io/badge/Firebase-10.x-ffca28?logo=firebase)](https://firebase.google.com/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.x-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.x-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
 [![Diraya](https://img.shields.io/badge/Powered%20by-Diraya-amber)](https://diraya.dev)
 
 ---
@@ -49,8 +49,8 @@ Foodify is a modern, full-stack restaurant management solution that streamlines 
 
 | Category | Technologies |
 |----------|-------------|
-| **Frontend** | React 18.x, Vite |
-| **Styling** | Tailwind CSS |
+| **Frontend** | React 19.x, Vite |
+| **Styling** | Tailwind CSS 4.x |
 | **State Management** | Redux Toolkit |
 | **Routing** | React Router v6 |
 | **Backend** | Firebase (Firestore, Authentication, Storage, Hosting) |
